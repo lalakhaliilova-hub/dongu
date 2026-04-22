@@ -1,0 +1,41 @@
+.box {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    top: 0; 
+    left: 0;
+    animation: dongu 4s infinite linear;
+}
+
+.blue { 
+    background: blue; 
+    transform: translate(0, 0); 
+    animation-delay: 0s; 
+}
+
+.green { 
+    background: green; 
+    transform: translate(300px, 0); 
+    animation-delay: 1s; 
+}
+
+.yellow { 
+    background: yellow; 
+    transform: translate(300px, 300px) ;
+    animation-delay: 2s; 
+}
+
+.red { 
+    background: red; 
+    transform: translate(0, 300px); 
+    animation-delay: 3s;
+}
+
+
+@keyframes dongu {
+    0%   { transform: translate(0, 0); }
+    25%  { transform: translate(300px, 0); }    
+    50%  { transform: translate(300px, 300px); }
+    75%  { transform: translate(0, 300px); }     
+    100% { transform: translate(0, 0); }         
+}
